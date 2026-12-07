@@ -1,10 +1,10 @@
-# DataRefiners Bedrock Viewer
+# Toronto Bedrock Viewer
 
 **Open the viewer:** https://arshahvaran.github.io/toronto_bedrock_viewer/
 
-The viewer maps the predicted depth to bedrock in 12 of Toronto's 25 wards on a grid of 250 m squares. Each square shows the depth from the lidar ground to the top of the rock and the half-width of its 90% prediction interval. The map also shows the sites the model learned from and the test sites. A Use case tab turns the depth at any point into notes for planning a borehole, with the sources of each note. Further tabs give a 3D view of the ground and the rock, the model results and an About page.
+The viewer maps the predicted depth to bedrock in 12 of Toronto's 25 wards on a grid of 250 m squares. Each square shows the depth from the lidar ground to the top of the rock and the half-width of its 90% prediction interval. The map also shows the sites the model learned from and the test sites. A Use case tab turns the depth at any point into notes for planning a borehole, with the sources of each note. Further tabs give a 3D view of the ground and the rock and an About page.
 
-The maps are for screening, not for design. They can help plan where and how deep to drill, but a site investigation is still needed at every site. On 74 test sites that were set aside before any model was fitted, the mean absolute error of the predicted rock elevation was 1.6 m, and 72 of the 74 true values lay inside the 90% interval. On the 16 test sites of one held-out block of the city, the error was 3.3 m, which suggests larger errors away from the sites the model learned from.
+The viewer is a beta version. Its maps could help plan where and how deep to drill, but a site investigation is still needed at every site. On 74 test sites that were set aside before any model was fitted, the mean absolute error of the predicted rock elevation was 1.6 m, and 72 of the 74 true values lay inside the 90% interval. On the 16 test sites of one held-out block of the city, the error was 3.3 m, which suggests larger errors away from the sites the model learned from.
 
 ## Who made it
 
