@@ -8,7 +8,7 @@ The viewer is a beta version. Its maps could help plan where and how deep to dri
 
 ## Who made it
 
-The viewer is part of the Big Project of CME538 (Introduction to Data Science for Civil and Mineral Engineers) at the University of Toronto, Fall 2026, by Team 04 (DataRefiners), namely Ali Reza Shahvaran, Abd El Rahman Ali, Shahpar Shoghi and Jerry Zhang. Jerry Zhang and Shahpar Shoghi led the viewer, and Jerry Zhang's first borehole viewer was its starting design. The page is one HTML file (`index.html`) built by step 11 of the team's data pipeline.
+The viewer is part of the Big Project of CME538 (Introduction to Data Science for Civil and Mineral Engineers) at the University of Toronto, Fall 2026, by Team 04 (DataRefiners), namely Abd El Rahman Ali, Ali Reza Shahvaran, Shahpar Shoghi and Jerry Zhang. Jerry Zhang and Shahpar Shoghi led the viewer, and Jerry Zhang's first borehole viewer was its starting design. The page is one HTML file (`index.html`) built by step 11 of the team's data pipeline.
 
 ## Data and licences
 
@@ -22,6 +22,6 @@ The viewer is part of the Big Project of CME538 (Introduction to Data Science fo
 | Boreholes of the outside check | Ontario Borehole Database, 2018 release | Open Government Licence - Ontario |
 | Streams | Toronto and Region Conservation Authority, Water Resource System | TRCA Open Data Licence v1.0 |
 
-Its base maps are by Esri (Powered by Esri). The page uses Leaflet, folium, plotly.js, Bootstrap, jQuery, Font Awesome, Leaflet.awesome-markers and Leaflet.pattern, loaded from public content delivery networks, and the fonts Fraunces, Hanken Grotesk and DM Mono from Google Fonts. The 20 sources of the Use case tab are listed inside the page.
+Its base maps are by Esri (Powered by Esri). The page uses Leaflet, folium, plotly.js, Bootstrap, jQuery, Font Awesome, Leaflet.awesome-markers and Leaflet.pattern, loaded from public content delivery networks, and the fonts Fraunces, Hanken Grotesk and DM Mono from Google Fonts. Each source cited in the Use case notes opens from its link in the page.
 
 The page needs an internet connection for its base maps and libraries.
