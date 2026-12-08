@@ -8,7 +8,7 @@ The viewer is a beta version. Its maps could help plan where and how deep to dri
 
 ## Who made it
 
-The viewer is part of the Big Project of CME538 (Introduction to Data Science for Civil and Mineral Engineers) at the University of Toronto, Fall 2026, by Team 04 (DataRefiners), namely Abd El Rahman Ali, Ali Reza Shahvaran, Shahpar Shoghi and Jerry Zhang. Jerry Zhang and Shahpar Shoghi led the viewer, and Jerry Zhang's first borehole viewer was its starting design. The page is one HTML file (`index.html`) built by step 11 of the team's data pipeline.
+The viewer is part of the Big Project of CME538 (Introduction to Data Science for Civil and Mineral Engineers) at the University of Toronto, Fall 2026, by Team 04 (DataRefiners), namely Abd El Rahman Ali, Ali Reza Shahvaran, Shahpar Shoghi and Jerry Zhang. Jerry Zhang and Shahpar Shoghi own the viewer step of the pipeline, and Jerry Zhang's first borehole viewer was its starting design. The page is one HTML file (`index.html`) built by step 11 of the team's data pipeline.
 
 ## Data and licences
 
